@@ -1,0 +1,7 @@
+Rank,Resume,Match_Score,Match_%,Matched_Skills,Missing_Skills
+1,resume6.txt,0.3437767778004672,34.38,"classification, git, machine learning, nlp, pandas, python","cosine similarity, data preprocessing, numpy"
+2,resume1.txt,0.3139713289603142,31.4,"git, machine learning, nlp, numpy, pandas, python","classification, cosine similarity, data preprocessing"
+3,resume3.txt,0.19790479625518406,19.79,"git, machine learning, nlp, pandas, python","classification, cosine similarity, data preprocessing, numpy"
+4,resume4.txt,0.16547952187760917,16.55,"numpy, pandas, python","classification, cosine similarity, data preprocessing, git, machine learning, nlp"
+5,resume5.txt,0.044219453416188576,4.42,-,"classification, cosine similarity, data preprocessing, git, machine learning, nlp, numpy, pandas, python"
+6,resume2.txt,0.023795306424391316,2.38,-,"classification, cosine similarity, data preprocessing, git, machine learning, nlp, numpy, pandas, python"
